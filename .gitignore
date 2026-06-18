@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+generated.txt
+generated_50k.txt
+
+*.pt
+*.pth
+
+.ipynb_checkpoints/
+
+.idea/
+.vscode/
